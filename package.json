@@ -1,0 +1,43 @@
+{
+  "name": "tool-augmented-rag",
+  "version": "1.0.0",
+  "description": "LangChain Tool-Augmented RAG Agent with Hybrid Retrieval, Long-Term Memory, and Multi-Tool Support",
+  "main": "dist/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "npx tsx main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "keywords": [
+    "langchain",
+    "rag",
+    "hybrid-retrieval",
+    "bm25",
+    "chromadb",
+    "agent",
+    "tool-use",
+    "memory",
+    "openrouter",
+    "huggingface"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.12",
+    "@langchain/community": "^1.1.15",
+    "@langchain/core": "^1.1.24",
+    "@langchain/openai": "^1.2.7",
+    "@langchain/textsplitters": "^1.0.1",
+    "chromadb": "^3.3.0",
+    "dotenv": "^16.6.1",
+    "langchain": "^1.2.24",
+    "openai": "^6.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.11",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

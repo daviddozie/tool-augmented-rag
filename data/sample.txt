@@ -1,0 +1,1 @@
+LangChain is a framework for building LLM applications. Agents use tools to answer questions. Hybrid retrieval combines vector search with BM25 keyword search.
